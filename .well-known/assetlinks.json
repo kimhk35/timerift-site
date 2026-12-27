@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "kr.mathmckay.timerift",
+    "sha256_cert_fingerprints": ["4B:86:29:29:4D:AA:18:C2:20:4E:81:BB:C9:F4:76:5E:A7:58:11:07:83:6C:42:24:CF:4C:B7:D8:A2:A0:BD:AB"]
+  }
+}]

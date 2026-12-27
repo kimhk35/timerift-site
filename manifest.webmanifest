@@ -1,0 +1,17 @@
+{
+  "name": "시간의 틈 — 한국사 타임슬립 RPG",
+  "short_name": "시간의 틈",
+  "description": "열한 시대를 건너며 이름 없는 사람들의 기록을 되찾는 한국사 RPG",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080c1c",
+  "theme_color": "#0f1722",
+  "icons": [
+    {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
